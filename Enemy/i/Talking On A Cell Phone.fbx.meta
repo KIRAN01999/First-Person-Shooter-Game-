@@ -1,0 +1,774 @@
+fileFormatVersion: 2
+guid: a8ddf6eb31925c541aa8ca8a80351ec7
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Talking On A Cell Phone(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: HeadBack
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: -1.628529, y: 61.34097, z: -0.16396266}
+      rotation: {x: -0.50000006, y: 0.49999997, z: 0.49999997, w: 0.50000006}
+      scale: {x: 0.636608, y: 0.636608, z: 0.636608}
+    - name: body_mp_eastern_fireteam_east_ar_lod1_LOD0_body_mp_eastern_fireteam_east_ar_lod1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_ball_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_ankle_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_ball_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_ankle_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_cosmetic_2
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_mainroot
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_hipholster_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_hiptwist_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_cosmetic_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_proc_spinelower
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_knee_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_kneedq_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_proc_collar_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_proc_spineupperlift
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_knee_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_hip_proc_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_proc_collar_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_cosmetic_4
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_hiptwist_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_hip_proc_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_shouldertwist_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_kneedq_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_shouldertwist_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_cosmetic_33
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_cosmetic_34
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_cosmetic_35
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_cosmetic_31
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_wristfronttwist1_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_wristfronttwist1_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_metapinky_le_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_eyeball_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: -4.2153673, y: 67.60031, z: -1.5356737}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_elbow_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_shoulder_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_teres_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_shoulder_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_elbow_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_teres_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head_mp_eastern_fireteam_east_ar_1_LOD0_head_sc_m_fortino_eyes
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: -4.068636, y: 67.542816, z: 1.0499043}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_wrist_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_metaring_le_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head_mp_eastern_fireteam_east_ar_1_LOD0_buckle_master_urban
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head_mp_eastern_fireteam_east_ar_1_LOD0_spetsnaz_goggle_sleeve
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head_mp_eastern_fireteam_east_ar_1_LOD0_spetsnaz_goggles
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head_mp_eastern_fireteam_east_ar_1_LOD0_spetsnaz_helmet_interior
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head_mp_eastern_fireteam_east_ar_1_LOD0_spetsnaz_helmet_cloth
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_pinky_le_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_pinky_le_2
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_pinky_le_3
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_nasolabial_ri_3
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_cheek_puff_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_chin
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_nasolabial_le_3
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_cheek_puff_le
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_head
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_wrist_ri
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head_mp_eastern_fireteam_east_ar_1_LOD0_mp_eastern_fireteam_balaclava_urban
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: body_mp_eastern_fireteam_east_ar_lod1_LOD0_usmc_ir_patch
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: body_mp_eastern_fireteam_east_ar_lod1_LOD0_gun_sling_buckle
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: body_mp_eastern_fireteam_east_ar_lod1_LOD0_base_male_arm_r
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_proc_spine4
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_metaring_ri_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_metapinky_ri_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_pinky_ri_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_sling_pivot
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_sling_target
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: body_mp_eastern_fireteam_east_ar_lod1_LOD0_gun_sling
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_pinky_ri_3
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_pinky_ri_2
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head_mp_eastern_fireteam_east_ar_1_LOD0_spetsnaz_goggles_glass
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_thumb_ri_2
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_thumb_ri_3
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_mid_ri_2
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_ring_ri_3
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_ring_ri_2
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_ring_ri_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_mid_ri_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_index_ri_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_metamid_ri_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_metaindex_ri_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_thumb_le_3
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_thumb_le_2
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_ring_le_3
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_ring_le_2
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_mid_le_3
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_mid_le_2
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_ring_le_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_mid_le_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_index_le_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_metaindex_le_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_metamid_le_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_thumb_le_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_thumb_ri_1
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_mid_ri_3
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_index_le_3
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_index_ri_2
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_index_ri_3
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: j_index_le_2
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: 0.07741642, y: 0, z: 0.0683341}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:Hips
+      parentName: Talking On A Cell Phone(Clone)
+      position: {x: -0.06214261, y: 39.916565, z: -0.27723724}
+      rotation: {x: -0.0313644, y: 0.046551842, z: 0.028238991, w: 0.9980239}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:Spine
+      parentName: mixamorig:Hips
+      position: {x: -0, y: 4.2376747, z: 0.047457203}
+      rotation: {x: 0.034731552, y: -0.01289754, z: -0.021118505, w: 0.9990903}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:Spine1
+      parentName: mixamorig:Spine
+      position: {x: -0, y: 4.9442606, z: -0.0000000020861073}
+      rotation: {x: 0.010091135, y: -0.002977572, z: -0.013546841, w: 0.9998529}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:Spine2
+      parentName: mixamorig:Spine1
+      position: {x: -0, y: 5.6505847, z: 9.0428637e-10}
+      rotation: {x: 0.009868048, y: -0.0031733855, z: -0.013572834, w: 0.9998542}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftShoulder
+      parentName: mixamorig:Spine2
+      position: {x: -2.8889844, y: 4.725166, z: -0.14367367}
+      rotation: {x: 0.6302805, y: -0.3984786, z: 0.5156493, w: 0.42198005}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftArm
+      parentName: mixamorig:LeftShoulder
+      position: {x: -0.000000010811043, y: 6.7893043, z: 0.000000083763744}
+      rotation: {x: -0.102381535, y: -0.22746494, z: 0.10769161, w: 0.9623826}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftForeArm
+      parentName: mixamorig:LeftArm
+      position: {x: 2.1114532e-10, y: 7.952149, z: 0.000000061802815}
+      rotation: {x: -0.001040595, y: -0.055631205, z: -0.012692408, w: 0.9983702}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftHand
+      parentName: mixamorig:LeftForeArm
+      position: {x: 0.000000016412507, y: 7.3065557, z: -0.00000014758103}
+      rotation: {x: 0.04422367, y: 0.28635496, z: -0.03312425, w: 0.9565291}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftHandIndex1
+      parentName: mixamorig:LeftHand
+      position: {x: 0.00000018224036, y: 10.221789, z: 0.000000012227197}
+      rotation: {x: 0.064596936, y: 0.021894462, z: -0.015758283, w: 0.9975468}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftHandIndex2
+      parentName: mixamorig:LeftHandIndex1
+      position: {x: 0.0000000058139413, y: 0.6610735, z: 0.000000009369174}
+      rotation: {x: -0.23417911, y: 0.0022008934, z: -0.06251424, w: 0.97017896}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftHandIndex3
+      parentName: mixamorig:LeftHandIndex2
+      position: {x: -0.10926315, y: 0.767817, z: 0.46826717}
+      rotation: {x: 0.10569388, y: 0.07017254, z: -0.08233211, w: 0.9884969}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftHandIndex4
+      parentName: mixamorig:LeftHandIndex3
+      position: {x: -0.20519926, y: 0.5481637, z: 0.23565926}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:Neck
+      parentName: mixamorig:Spine2
+      position: {x: -0, y: 6.356909, z: -0.00000006926301}
+      rotation: {x: 0.043482814, y: 0.00086097204, z: -0.00393413, w: 0.9990461}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:Head
+      parentName: mixamorig:Neck
+      position: {x: -0, y: 3.2962532, z: -0.3258622}
+      rotation: {x: -0.06595837, y: -0.011932663, z: 0.0014932819, w: 0.9977499}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:HeadTop_End
+      parentName: mixamorig:Head
+      position: {x: -0, y: 9.162445, z: -0.9057847}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightShoulder
+      parentName: mixamorig:Spine2
+      position: {x: 2.8889844, y: 4.7287927, z: 0.18018036}
+      rotation: {x: 0.6188468, y: 0.42299074, z: -0.48832744, w: 0.4468153}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightArm
+      parentName: mixamorig:RightShoulder
+      position: {x: -0.000000007269473, y: 6.7893047, z: 0.00000003683717}
+      rotation: {x: -0.09474267, y: 0.27387497, z: -0.105092384, w: 0.9513002}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightForeArm
+      parentName: mixamorig:RightArm
+      position: {x: -0.0000000030598928, y: 7.9123764, z: 0.000000046708145}
+      rotation: {x: -0.008170364, y: 0.037756346, z: 0.02845918, w: 0.9988483}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightHand
+      parentName: mixamorig:RightForeArm
+      position: {x: -0.00000006532817, y: 7.2556615, z: 0.000000037287144}
+      rotation: {x: 0.052803617, y: -0.7653721, z: -0.02704213, w: 0.6408479}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightHandIndex1
+      parentName: mixamorig:RightHand
+      position: {x: -0.00000009236175, y: 6.8106055, z: 0.00000007187283}
+      rotation: {x: 0.04488046, y: 0.96753514, z: 0.040210303, w: -0.24544778}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightHandIndex2
+      parentName: mixamorig:RightHandIndex1
+      position: {x: -0.00000008515723, y: 1.9511062, z: -0.000000073942886}
+      rotation: {x: 0.34831434, y: 0.0072856215, z: -0.08948851, w: 0.93306804}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightHandIndex3
+      parentName: mixamorig:RightHandIndex2
+      position: {x: -0.4063103, y: 1.3467896, z: -1.3150178}
+      rotation: {x: 0.37307152, y: -0.1672455, z: -0.28835037, w: 0.8658526}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightHandIndex4
+      parentName: mixamorig:RightHandIndex3
+      position: {x: -1.1428607, y: -0.463575, z: -1.2024709}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftUpLeg
+      parentName: mixamorig:Hips
+      position: {x: -3.9048107, y: -2.3510284, z: 0.07570039}
+      rotation: {x: -0.1346857, y: 0.07839232, z: 0.9847182, w: 0.07774602}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftLeg
+      parentName: mixamorig:LeftUpLeg
+      position: {x: -0.000000005122099, y: 17.046034, z: 2.6246783e-10}
+      rotation: {x: -0.13880709, y: 0.015641803, z: -0.036131345, w: 0.9895365}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftFoot
+      parentName: mixamorig:LeftLeg
+      position: {x: 0.000000013642006, y: 15.433568, z: -0.000000013920262}
+      rotation: {x: 0.44833425, y: 0.041023165, z: 0.03579053, w: 0.89220655}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftToeBase
+      parentName: mixamorig:LeftFoot
+      position: {x: -2.0804691e-11, y: 7.6360145, z: 0.00000010427427}
+      rotation: {x: 0.38836503, y: 0.06248429, z: -0.0204235, w: 0.91915786}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:LeftToe_End
+      parentName: mixamorig:LeftToeBase
+      position: {x: -0.000000006276947, y: 3.1398113, z: -2.3162139e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightUpLeg
+      parentName: mixamorig:Hips
+      position: {x: 3.9048107, y: -2.3510284, z: 0.35361826}
+      rotation: {x: 0.089767076, y: -0.016575176, z: 0.99550587, w: 0.025203602}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightLeg
+      parentName: mixamorig:RightUpLeg
+      position: {x: 0.0000000062144796, y: 17.034668, z: -0.0000000035540288}
+      rotation: {x: -0.08804991, y: -0.0851345, z: 0.024829952, w: 0.9921607}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightFoot
+      parentName: mixamorig:RightLeg
+      position: {x: 0.0000000028771092, y: 15.481251, z: 0.00000004972677}
+      rotation: {x: 0.48940656, y: 0.019822165, z: -0.01861002, w: 0.87163186}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightToeBase
+      parentName: mixamorig:RightFoot
+      position: {x: 2.2100455e-10, y: 7.6062036, z: 0.0000001318001}
+      rotation: {x: 0.4085481, y: -0.06395696, z: 0.019775093, w: 0.9102785}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:RightToe_End
+      parentName: mixamorig:RightToeBase
+      position: {x: 0.0000000154633, y: 3.141944, z: -0.0000000014811216}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
